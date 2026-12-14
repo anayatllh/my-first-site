@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>টাচলেস সোপ ডিসপেনসার</title>
+<meta name="claude:search" content="A Bangla one-page shop landing page for an Automatic Touchless Soap Dispenser, with a deep teal hero showing a drawn white foam dispenser above a palm, labelled parts, price and order button. Visitors read the features, how-to steps, specifications and FAQ, then fill a cash-on-delivery order form with live total. Also called a product sales page, e-commerce landing page or order page.">
+<meta name="description" content="অটোমেটিক টাচলেস সোপ ডিসপেনসার — হাত নিচে রাখলেই ০.২৫ সেকেন্ডে ফোম, USB Type-C রিচার্জেবল, ব্যাটারি লেভেল ডিসপ্লে। ক্যাশ অন ডেলিভারিতে সারা দেশে হোম ডেলিভারি।">
+<meta property="og:type" content="product">
+<meta property="og:title" content="অটোমেটিক টাচলেস সোপ ডিসপেনসার">
+<meta property="og:description" content="হাত নিচে রাখলেই ফোম, পাম্প ছুঁতে হয় না। USB Type-C রিচার্জেবল। ক্যাশ অন ডেলিভারি।">
+<meta name="theme-color" content="#0d5b54">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d5b54'/%3E%3Cpath d='M16 5s8 8.5 8 14a8 8 0 0 1-16 0c0-5.5 8-14 8-14z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--teal:#0d5b54;--teal2:#0a4b45;--deep:#06332f;--bg:#fff;--ink:#132624;--soft:#4b605d;--mint:#e3f3ee;--card:#fff;--line:#d3e5e0;--acc:#ff7b39;--acc2:#ff955e;--acc-ink:#1f0c02;--on:#fff;--on2:#cfe7e2;--ok:#0d7a58;--no:#bf3e2a;--yes-bg:#e3f3ee}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--teal:#0b4b45;--teal2:#093f3a;--deep:#052723;--bg:#0b1b19;--ink:#e6f1ee;--soft:#a3bdb8;--mint:#0f2926;--card:#12302c;--line:#24493f;--ok:#55d3a8;--no:#ff8b74;--yes-bg:#163a35}}
+:root[data-theme=dark]{color-scheme:dark;--teal:#0b4b45;--teal2:#093f3a;--deep:#052723;--bg:#0b1b19;--ink:#e6f1ee;--soft:#a3bdb8;--mint:#0f2926;--card:#12302c;--line:#24493f;--ok:#55d3a8;--no:#ff8b74;--yes-bg:#163a35}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;line-height:1.2;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:21px}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.sub{color:var(--soft);max-width:62ch;margin-top:10px}
+:focus-visible{outline:3px solid #ffc94d;outline-offset:2px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:999px;border:2px solid transparent;font:700 17px/1.2 "Hind Siliguri",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.acc{background:var(--acc);color:var(--acc-ink)}
+.btn.acc:hover{background:var(--acc2)}
+.btn.ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.sm{min-height:44px;padding:8px 18px;font-size:16px}
+.btn svg{width:22px;height:22px;flex:none}
+
+.demo{background:#ffe28a;color:#2a1d00;font-size:15px;text-align:center;padding:8px 16px}
+
+.top{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff;padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.12)}
+.bar{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px/1.2 "Baloo Da 2",sans-serif;margin-right:auto}
+.brand svg{width:34px;height:34px;flex:none}
+.links{display:flex;gap:22px}
+.links a{text-decoration:none;color:var(--on2);font-weight:500}
+.links a:hover{color:#fff}
+
+.hero{background:var(--teal);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(36px,5vw,72px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"head pic" "buy pic";column-gap:clamp(24px,4vw,64px);align-items:center}
+.hhead{grid-area:head;align-self:end}
+.hbuy{grid-area:buy;align-self:start;margin-top:24px}
+.hpic{grid-area:pic;margin:0}
+.hpic svg{display:block;width:100%;height:auto;max-width:600px;margin-inline:auto}
+.en{color:var(--on2);font-weight:500;margin-bottom:6px}
+h1{font-size:clamp(34px,4.6vw,52px)}
+.lead{margin-top:16px;color:#e8f5f2;max-width:34em;font-size:18px}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.price b{font:800 clamp(40px,5vw,54px)/1 "Baloo Da 2",sans-serif}
+.price s{color:var(--on2);font-size:22px}
+.off{background:#ffc94d;color:#2a1d00;font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;align-self:center}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.trust{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--on2);font-size:16px}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust svg{width:24px;height:24px;flex:none;color:#ffc94d}
+
+.art text{font-family:"Hind Siliguri",sans-serif;font-weight:600;font-size:24px;fill:#fff}
+.art .t2{fill:var(--on2);font-weight:500}
+.beam{animation:pulse 2.6s ease-in-out infinite}
+.drip{animation:bob 2.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.4}}
+@keyframes bob{50%{transform:translateY(5px)}}
+
+.cmp{margin-top:32px}
+.crow{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr) minmax(0,1fr);gap:10px 18px;padding:16px 0;border-top:1px solid var(--line);align-items:center}
+.crow.head{border-top:0;padding-bottom:4px;font-weight:700}
+.crow.head span:last-child{color:var(--ok)}
+.crow h3{font-size:19px}
+.crow p{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px}
+.crow p svg{width:22px;height:22px;flex:none;margin-top:3px}
+.crow .no{color:var(--soft)}
+.crow .no svg{color:var(--no)}
+.crow .yes{background:var(--yes-bg);font-weight:500}
+.crow .yes svg{color:var(--ok)}
+
+.feat{background:var(--mint)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:18px;margin-top:32px}
+.f{background:var(--card);border-radius:22px;padding:26px}
+.ic{width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:28px;height:28px}
+.f p{color:var(--soft);margin-top:6px}
+
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative}
+.steps li{position:relative;padding-top:4px}
+.steps .ic{background:var(--acc);color:var(--acc-ink);position:relative;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:32px;left:72px;right:8px;border-top:2px dashed var(--line)}
+.steps p{color:var(--soft);margin-top:6px;max-width:30ch}
+.ratio{margin-top:36px;max-width:720px}
+.ratio h3{font-size:19px;margin-bottom:10px}
+.rbar{display:flex;height:52px;border-radius:14px;overflow:hidden;font-weight:600}
+.rbar span{display:flex;align-items:center;padding-inline:14px;white-space:nowrap}
+.rbar .soap{width:25%;background:var(--teal);color:#fff}
+.rbar .water{width:75%;background:#bfe6f2;color:#0b3442}
+.ratio p{color:var(--soft);font-size:15px;margin-top:8px}
+
+.us{background:var(--mint)}
+.ugrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.chips{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:var(--card);border-radius:999px;padding:10px 18px;font-weight:500}
+.specs{margin:24px 0 0;background:var(--card);border-radius:22px;padding:8px 24px}
+.specs div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 18px;padding:13px 0;border-top:1px solid var(--line)}
+.specs div:first-child{border-top:0}
+.specs dt{color:var(--soft)}
+.specs dd{margin:0;font-weight:600}
+
+.order{background:var(--teal);color:#fff}
+.ogrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.order .sub{color:#e0f1ed}
+.flow{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:4px}
+.flow li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:start;padding:10px 0}
+.flow i{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;font-style:normal;font-weight:700}
+.flow b{display:block}
+.flow span{color:var(--on2);font-size:16px}
+.contact{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.contact p{width:100%;color:var(--on2)}
+
+.card{background:var(--card);color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,34px);box-shadow:0 24px 60px rgba(2,30,27,.28)}
+.form h3{font-size:24px;margin-bottom:8px}
+.fld{margin-top:16px;border:0;padding:0}
+.fld label,.fld legend{display:block;font-weight:600;margin-bottom:6px;padding:0}
+input,textarea{width:100%;font:16px/1.5 "Hind Siliguri",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;min-height:48px}
+textarea{resize:vertical}
+input:focus,textarea:focus{border-color:var(--teal);outline:2px solid var(--teal);outline-offset:0}
+[aria-invalid=true]{border-color:var(--no)}
+.err{color:var(--no);font-size:14px;margin-top:4px;min-height:0}
+.err:empty{display:none}
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.area legend{grid-column:1/-1}
+.opt{display:flex!important;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font-weight:400!important;margin:0!important}
+.opt input{width:20px;height:20px;min-height:0;margin:3px 0 0;accent-color:var(--teal);flex:none}
+.opt b{display:block;font-weight:600}
+.opt small{color:var(--soft);font-size:14px}
+.opt:has(input:checked){border-color:var(--teal);background:var(--yes-bg)}
+.qty{display:flex;align-items:center;gap:8px;max-width:190px}
+.qty button{width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;flex:none}
+.qty input{text-align:center;font-weight:700}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sum{margin-top:22px;border-top:1px solid var(--line);padding-top:12px}
+.sum p{display:flex;justify-content:space-between;gap:12px;padding:4px 0;color:var(--soft)}
+.sum .tot{color:var(--ink);font-weight:700;font-size:20px;border-top:1px dashed var(--line);margin-top:6px;padding-top:10px}
+.wide{width:100%;margin-top:18px;white-space:normal;text-align:center;font-size:18px;min-height:56px}
+.wide:disabled{opacity:.6;cursor:wait}
+.msg{color:var(--no);font-weight:600;margin-top:10px}
+.msg:empty{display:none}
+.fine{color:var(--soft);font-size:14px;margin-top:10px;text-align:center}
+.done{text-align:center}
+.done .ic{background:var(--ok);margin:4px auto 16px;width:64px;height:64px}
+.done h3{font-size:28px}
+.done dl{display:grid;grid-template-columns:auto auto;justify-content:center;gap:4px 16px;margin:16px 0;text-align:left}
+.done dt{color:var(--soft)}
+.done dd{margin:0;font-weight:700}
+.done p{color:var(--soft);max-width:40ch;margin-inline:auto}
+.done .btn{margin-top:14px}
+.done .again{background:none;border:0;color:var(--teal);text-decoration:underline;font:600 16px "Hind Siliguri",sans-serif;cursor:pointer;margin-top:14px;min-height:44px}
+:root[data-theme=dark] .done .again{color:var(--ok)}
+
+.faqs{margin-top:28px;max-width:860px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-weight:600;font-size:18px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--teal);transition:transform .2s}
+:root[data-theme=dark] summary::after{color:var(--ok)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);padding-bottom:18px;max-width:70ch}
+
+footer{background:var(--deep);color:var(--on2);font-size:15px}
+.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:center}
+footer b{color:#fff;font:700 19px "Baloo Da 2",sans-serif}
+
+.mbar{display:none}
+@media(max-width:860px){
+  .links{display:none}
+  .hgrid,.ugrid,.ogrid{grid-template-columns:minmax(0,1fr)}
+  .hgrid{grid-template-areas:"head" "pic" "buy"}
+  .hpic{margin-top:18px}
+  .hpic svg{max-width:480px}
+  .hbuy{margin-top:8px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps li{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:16px}
+  .steps .ic{grid-row:span 2;margin:0}
+  .steps li:not(:last-child)::after{top:64px;bottom:-14px;left:27px;right:auto;border-top:0;border-left:2px dashed var(--line)}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:12px;background:var(--deep);color:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -8px 24px rgba(0,0,0,.2);transition:transform .25s}
+  .mbar b{font:800 24px/1 "Baloo Da 2",sans-serif}
+  .mbar s{color:var(--on2);font-size:15px;margin-left:6px}
+  .mbar.off{transform:translateY(110%)}
+  footer{padding-bottom:96px}
+}
+@media(max-width:600px){
+  .crow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .crow h3{grid-column:1/-1}
+  .crow.head span:first-child{display:none}
+  .crow p{padding:10px;font-size:15px;gap:6px}
+  .crow p svg{width:18px;height:18px}
+  .area{grid-template-columns:minmax(0,1fr)}
+  .specs div{grid-template-columns:minmax(0,1fr)}
+  .ctas .btn{flex:1 1 auto}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script src="config.js"></script>
+</head>
+<body>
+
+<div class="demo" id="demo" hidden>ডেমো মোড: দাম নমুনা, অর্ডার এখনো কোথাও জমা হচ্ছে না। <b>config.js</b>-এ Google Sheet লিংক বা WhatsApp নম্বর বসালে চালু হবে।</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="শুরুতে যান">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff" opacity=".14"/><path d="M16 5s8 8.5 8 14a8 8 0 0 1-16 0c0-5.5 8-14 8-14z" fill="#fff"/><circle cx="13" cy="19" r="2.2" fill="#0d5b54" opacity=".35"/></svg>
+      <span data-shop>টাচলেস ডিসপেনসার</span>
+    </a>
+    <nav class="links" aria-label="পেজের অংশ">
+      <a href="#features">বৈশিষ্ট্য</a>
+      <a href="#how">ব্যবহারের নিয়ম</a>
+      <a href="#specs">স্পেসিফিকেশন</a>
+      <a href="#faq">প্রশ্নোত্তর</a>
+    </nav>
+    <a class="btn acc sm" href="#order">অর্ডার করুন</a>
+  </div>
+</header>
+
+<main>
+<section class="hero band" id="top">
+  <div class="wrap hgrid">
+    <div class="hhead">
+      <p class="en">Automatic Touchless Soap Dispenser</p>
+      <h1>অটোমেটিক টাচলেস সোপ ডিসপেনসার</h1>
+      <p class="lead">হাত নিচে রাখলেই ০.২৫ সেকেন্ডে ফোম সাবান বের হয় — পাম্প ছুঁতে হয় না। USB Type-C দিয়ে চার্জ হয়, আর চার্জ কতটা আছে তা সামনেই দেখা যায়।</p>
+    </div>
+
+    <figure class="hpic">
+      <svg class="art" viewBox="0 0 640 620" role="img" aria-labelledby="art-t">
+        <title id="art-t">সাদা টাচলেস সোপ ডিসপেনসারের নজলের নিচে হাত রাখায় ফোম বের হচ্ছে; সেন্সর, ব্যাটারি লেভেল, ট্যাংক ও Type-C পোর্ট চিহ্নিত</title>
+        <defs>
+          <linearGradient id="g-body" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f1f6f5"/><stop offset="1" stop-color="#cbdbd8"/></linearGradient>
+          <linearGradient id="g-spout" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfdeda"/></linearGradient>
+          <linearGradient id="g-soap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a6e6d7"/><stop offset="1" stop-color="#4db6a0"/></linearGradient>
+          <linearGradient id="g-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7b39" stop-opacity=".55"/><stop offset="1" stop-color="#ff7b39" stop-opacity="0"/></linearGradient>
+          <linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a079"/><stop offset="1" stop-color="#c08259"/></linearGradient>
+          <clipPath id="c-body"><path d="M250,166 Q250,120 296,120 L344,120 Q390,120 390,166 L390,542 Q390,560 372,560 L268,560 Q250,560 250,542 Z"/></clipPath>
+          <clipPath id="c-hand"><path d="M30,386 C60,380 84,378 106,376 C132,374 152,368 178,368 C208,368 230,372 252,366 C267,362 273,375 263,383 C247,399 214,408 178,412 C134,418 88,428 30,442 Z"/></clipPath>
+        </defs>
+
+        <circle cx="330" cy="330" r="272" fill="#fff" opacity=".05"/>
+        <circle cx="330" cy="330" r="190" fill="#fff" opacity=".06"/>
+        <ellipse cx="322" cy="566" rx="124" ry="13" fill="#02201d" opacity=".35"/>
+
+        <path class="beam" d="M204,210 L238,210 L270,366 L170,366 Z" fill="url(#g-beam)"/>
+
+        <path d="M262,160 L172,160 Q148,160 148,182 Q148,204 172,204 L262,204 Z" fill="url(#g-spout)"/>
+        <path d="M162,168 L248,168" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="170" cy="204" rx="12" ry="3.5" fill="#2b4744"/>
+        <rect x="202" y="200" width="34" height="8" rx="4" fill="#1b2c2a"/>
+        <rect x="208" y="202" width="10" height="2" rx="1" fill="#fff" opacity=".55"/>
+
+        <path d="M250,166 Q250,120 296,120 L344,120 Q390,120 390,166 L390,542 Q390,560 372,560 L268,560 Q250,560 250,542 Z" fill="url(#g-body)"/>
+        <g clip-path="url(#c-body)">
+          <rect x="356" y="110" width="40" height="460" fill="#7f9f9a" opacity=".22"/>
+          <rect x="246" y="526" width="150" height="44" fill="#bfd2ce"/>
+        </g>
+        <path d="M261,174 L261,516" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        <path d="M250,216 L390,216" stroke="#c2d4d0" stroke-width="2"/>
+        <ellipse cx="318" cy="131" rx="38" ry="5" fill="#fff"/>
+
+        <rect x="283" y="262" width="74" height="30" rx="15" fill="#163330"/>
+        <rect x="294" y="270" width="9" height="14" rx="2" fill="#6be3c6"/>
+        <rect x="309" y="270" width="9" height="14" rx="2" fill="#6be3c6"/>
+        <rect x="324" y="270" width="9" height="14" rx="2" fill="#6be3c6"/>
+        <rect x="339" y="270" width="9" height="14" rx="2" fill="#2e504b"/>
+
+        <rect x="272" y="336" width="96" height="176" rx="18" fill="#d6f1ea" stroke="#b3d3cd" stroke-width="2"/>
+        <path d="M274,402 Q297,394 320,402 T366,402 L366,494 Q366,510 350,510 L290,510 Q274,510 274,494 Z" fill="url(#g-soap)"/>
+        <circle cx="296" cy="440" r="4" fill="#fff" opacity=".7"/>
+        <circle cx="336" cy="462" r="3" fill="#fff" opacity=".7"/>
+        <circle cx="318" cy="487" r="5" fill="#fff" opacity=".6"/>
+        <circle cx="349" cy="428" r="2.5" fill="#fff" opacity=".7"/>
+        <rect x="281" y="346" width="6" height="150" rx="3" fill="#fff" opacity=".6"/>
+        <rect x="386" y="486" width="8" height="26" rx="3" fill="#29403d"/>
+
+        <g class="drip">
+          <circle cx="170" cy="215" r="10" fill="#fff"/>
+          <circle cx="163" cy="227" r="8" fill="#f3f8f7"/>
+          <circle cx="178" cy="228" r="8.5" fill="#eaf3f1"/>
+        </g>
+
+        <path d="M30,386 C60,380 84,378 106,376 C132,374 152,368 178,368 C208,368 230,372 252,366 C267,362 273,375 263,383 C247,399 214,408 178,412 C134,418 88,428 30,442 Z" fill="url(#g-skin)"/>
+        <g clip-path="url(#c-hand)"><path d="M20,418 C90,406 170,398 275,388 L275,460 L20,460 Z" fill="#a86f48" opacity=".45"/></g>
+        <path d="M58,384 C88,379 120,375 150,370 C182,366 222,372 250,367" stroke="#ecbb93" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M96,380 C94,362 108,348 126,346 C140,345 144,356 134,362 C124,368 114,372 110,382 Z" fill="#cf946b"/>
+        <path d="M104,368 C107,358 115,351 125,350" stroke="#ecbb93" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <path d="M-10,380 L44,374 Q56,373 58,388 L62,438 Q63,452 48,454 L-10,462 Z" fill="#eef3f2"/>
+        <path d="M44,374 Q56,373 58,388 L62,438 Q63,452 48,454 L40,455 L36,375 Z" fill="#c9d8d5"/>
+
+        <circle cx="160" cy="362" r="12" fill="#eef5f3"/>
+        <circle cx="196" cy="364" r="10" fill="#eef5f3"/>
+        <circle cx="178" cy="356" r="16" fill="#fff"/>
+        <circle cx="166" cy="345" r="10" fill="#fff"/>
+        <circle cx="188" cy="342" r="9" fill="#fff"/>
+        <circle cx="177" cy="333" r="7" fill="#fff"/>
+        <circle cx="206" cy="350" r="4" fill="#fff" opacity=".8"/>
+        <circle cx="148" cy="350" r="3" fill="#fff" opacity=".8"/>
+
+        <g stroke="#fff" stroke-opacity=".6" stroke-width="1.6" fill="none">
+          <path d="M214,164 L214,112 L196,112"/>
+          <path d="M357,277 L380,256 L412,256"/>
+          <path d="M368,428 L412,410"/>
+          <path d="M394,500 L412,522"/>
+        </g>
+        <g fill="#fff">
+          <circle cx="214" cy="164" r="4.5"/><circle cx="357" cy="277" r="4.5"/><circle cx="368" cy="428" r="4.5"/><circle cx="394" cy="500" r="4.5"/>
+        </g>
+        <text x="18" y="120">ইনফ্রারেড সেন্সর</text>
+        <text x="420" y="252">ব্যাটারি লেভেল</text><text class="t2" x="420" y="282">ডিসপ্লে</text>
+        <text x="420" y="408">৩৮০ মি.লি.</text><text class="t2" x="420" y="438">স্বচ্ছ ট্যাংক</text>
+        <text x="420" y="526">Type-C</text><text class="t2" x="420" y="556">রিচার্জেবল</text>
+        <text x="18" y="482">হাত রাখলেই</text><text class="t2" x="18" y="512">০.২৫ সেকেন্ডে ফোম</text>
+      </svg>
+    </figure>
+
+    <div class="hbuy">
+      <div class="price"><b data-price>৳১,২৯০</b><s data-old>৳১,৮৯০</s><span class="off" data-off></span></div>
+      <div class="ctas">
+        <a class="btn acc" href="#order">এখনই অর্ডার করুন</a>
+        <a class="btn ghost" href="#features">বিস্তারিত দেখুন</a>
+      </div>
+      <ul class="trust">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg>ক্যাশ অন ডেলিভারি</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h5l3 3.5V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>সারা দেশে হোম ডেলিভারি</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>পণ্য দেখে টাকা দিন</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>সাধারণ পাম্প বোতল বনাম টাচলেস ডিসপেনসার</h2>
+    <p class="sub">সাবান নিতে গিয়ে যে পাম্পটা সবাই নোংরা হাতে চাপে, সেটাই বাদ দিন।</p>
+    <div class="cmp">
+      <div class="crow head"><span></span><span>সাধারণ পাম্প বোতল</span><span>টাচলেস ডিসপেনসার</span></div>
+      <div class="crow"><h3>সাবান নেওয়া</h3><p class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>নোংরা হাতে পাম্প চাপতে হয়</p><p class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>হাত নিচে ধরলেই ফোম, কিছু ছুঁতে হয় না</p></div>
+      <div class="crow"><h3>পাম্পের গা</h3><p class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>সবার হাত লাগে, সাবান-ময়লার দাগ জমে</p><p class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>কারো হাত লাগে না, পরিষ্কার থাকে</p></div>
+      <div class="crow"><h3>সাবানের খরচ</h3><p class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>জোরে চাপলে বেশি পড়ে, অপচয় হয়</p><p class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>প্রতিবার মাপমতো ফোম, সাবান পানিতে মিশিয়ে চলে</p></div>
+      <div class="crow"><h3>বাচ্চা ও বয়স্কদের জন্য</h3><p class="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>শক্ত পাম্প চাপতে কষ্ট হয়</p><p class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>হাত বাড়ালেই হয়, সবাই সহজে পারে</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band feat" id="features">
+  <div class="wrap">
+    <h2>যা যা আছে এই ডিসপেনসারে</h2>
+    <div class="fgrid">
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="8" y="3" width="8" height="4" rx="2"/><path d="M9.5 10a3.5 3.5 0 0 0 5 0M7 13a7 7 0 0 0 10 0M4.5 16a10.5 10.5 0 0 0 15 0"/></svg></div><h3>ইনফ্রারেড সেন্সর</h3><p>সেন্সরের নিচে হাত আনলেই ০.২৫ সেকেন্ডে ফোম বের হয়, হাত সরালে থেমে যায়।</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="14" r="4"/><circle cx="15.5" cy="11" r="5"/><circle cx="16" cy="19" r="2"/><circle cx="7" cy="6.5" r="1.6"/></svg></div><h3>নরম ঘন ফোম</h3><p>লিকুইড সাবান পানির সঙ্গে মিশে ফোম হয়ে বের হয়, তাই অল্প সাবানে বেশি দিন চলে।</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="6" rx="1.5"/><path d="M6.5 8h11v4a5.5 5.5 0 0 1-11 0zM12 17.5V22"/></svg></div><h3>USB Type-C রিচার্জ</h3><p>ব্যাটারি কিনতে বা বদলাতে হয় না — মোবাইলের চার্জার দিয়েই চার্জ দিন।</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2" y="7" width="18" height="10" rx="2.5"/><path d="M22.5 10.5v3M5.5 10v4M9 10v4M12.5 10v4"/></svg></div><h3>ব্যাটারি লেভেল ডিসপ্লে</h3><p>সামনের আলো দেখেই বোঝা যায় চার্জ কতটা আছে — হঠাৎ বন্ধ হয়ে যাওয়ার ঝামেলা নেই।</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5A2.5 2.5 0 0 0 12 17"/></svg></div><h3>IPX4 পানিরোধী</h3><p>বেসিনের পাশে রাখলে পানির ছিটা লাগবেই — তাতে কোনো সমস্যা হয় না।</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3h6M10 3v3M14 3v3"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="M6 13c2-1 4 1 6 0s4-1 6 0"/></svg></div><h3>৩৮০ মি.লি. ট্যাংক</h3><p>বড় স্বচ্ছ ট্যাংক, ঘন ঘন ভরতে হয় না; সাবান কতটা আছে বাইরে থেকেই দেখা যায়।</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>তিন ধাপে চালু করুন</h2>
+    <ol class="steps">
+      <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3h6M10 3v3M14 3v3"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="M6 13c2-1 4 1 6 0s4-1 6 0"/></svg></div><h3>সাবান-পানি ভরুন</h3><p>১ ভাগ লিকুইড সাবানের সঙ্গে ৩ ভাগ পানি মিশিয়ে ট্যাংকে ঢালুন।</p></li>
+      <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="6" rx="1.5"/><path d="M6.5 8h11v4a5.5 5.5 0 0 1-11 0zM12 17.5V22"/></svg></div><h3>চার্জ দিন</h3><p>প্রথমবার Type-C কেবল দিয়ে পুরো চার্জ দিন, তারপর সুইচ অন করুন।</p></li>
+      <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 12V5.5a1.5 1.5 0 0 1 3 0V11M10 11V4a1.5 1.5 0 0 1 3 0v7M13 11V5a1.5 1.5 0 0 1 3 0v7M16 12V8a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3.6 15a1.6 1.6 0 0 1 2.6-1.8L7 14.5"/></svg></div><h3>হাত রাখুন</h3><p>নজলের নিচে হাত আনলেই ফোম — ব্যস, হাত ধোয়া শুরু।</p></li>
+    </ol>
+    <div class="ratio">
+      <h3>মিশ্রণের অনুপাত</h3>
+      <div class="rbar"><span class="soap">সাবান ১ ভাগ</span><span class="water">পানি ৩ ভাগ</span></div>
+      <p>ঘন সাবান সরাসরি দিলে ফোম কম হয় এবং নজল আটকে যেতে পারে।</p>
+    </div>
+  </div>
+</section>
+
+<section class="band us" id="specs">
+  <div class="wrap ugrid">
+    <div>
+      <h2>যেখানে মানায়</h2>
+      <p class="sub">যেখানে অনেকে একই বেসিনে হাত ধোয়, সেখানেই টাচলেস সবচেয়ে কাজের।</p>
+      <ul class="chips">
+        <li>বাড়ির বাথরুম ও বেসিন</li>
+        <li>রান্নাঘর (ডিশওয়াশ দিয়ে)</li>
+        <li>অফিস ও কারখানার ওয়াশরুম</li>
+        <li>রেস্টুরেন্ট ও খাবারের দোকান</li>
+        <li>ক্লিনিক ও ডাক্তারের চেম্বার</li>
+        <li>স্কুল ও বাচ্চাদের ঘর</li>
+      </ul>
+    </div>
+    <div>
+      <h2>স্পেসিফিকেশন</h2>
+      <dl class="specs">
+        <div><dt>ধরন</dt><dd>অটোমেটিক টাচলেস ফোম সোপ ডিসপেনসার</dd></div>
+        <div><dt>ধারণক্ষমতা</dt><dd>৩৮০ মি.লি.</dd></div>
+        <div><dt>সেন্সর</dt><dd>ইনফ্রারেড, ০.২৫ সেকেন্ডে সাড়া</dd></div>
+        <div><dt>চার্জিং</dt><dd>USB Type-C, রিচার্জেবল লিথিয়াম ব্যাটারি</dd></div>
+        <div><dt>চার্জ নির্দেশক</dt><dd>সামনে LED ব্যাটারি লেভেল ডিসপ্লে</dd></div>
+        <div><dt>পানিরোধী</dt><dd>IPX4 (পানির ছিটা সহ্য করে)</dd></div>
+        <div><dt>উপাদান</dt><dd>ABS প্লাস্টিক</dd></div>
+        <div><dt>বক্সে থাকছে</dt><dd>ডিসপেনসার, Type-C কেবল, ব্যবহার নির্দেশিকা</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band order" id="order">
+  <div class="wrap ogrid">
+    <div>
+      <h2>অর্ডার করুন, টাকা দিন পণ্য হাতে পেয়ে</h2>
+      <p class="sub">ফর্মটি পূরণ করে কনফার্ম করুন। অগ্রিম কোনো টাকা লাগবে না।</p>
+      <ol class="flow">
+        <li><i>১</i><div><b>ফর্ম পূরণ</b><span>নাম, মোবাইল নম্বর ও ঠিকানা দিন</span></div></li>
+        <li><i>২</i><div><b>ফোনে কনফার্মেশন</b><span>আমাদের প্রতিনিধি ফোন করে অর্ডার নিশ্চিত করবেন</span></div></li>
+        <li><i>৩</i><div><b>হোম ডেলিভারি</b><span>কুরিয়ারে পণ্য পৌঁছে যাবে আপনার ঠিকানায়</span></div></li>
+        <li><i>৪</i><div><b>দেখে টাকা দিন</b><span>পণ্য হাতে পেয়ে ডেলিভারি ম্যানকে টাকা দিন</span></div></li>
+      </ol>
+      <div class="contact" data-contact hidden>
+        <p>ফর্ম পূরণ করতে না চাইলে সরাসরি অর্ডার করুন:</p>
+        <a class="btn ghost" data-call hidden href="#order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>কল করুন <span data-num></span></a>
+        <a class="btn ghost" data-wa hidden href="#order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1c-1-.4-2.4-1.8-2.8-2.8l1-1-1-2z"/></svg>WhatsApp</a>
+      </div>
+    </div>
+
+    <div>
+      <form class="card form" id="order-form" novalidate>
+        <h3>ডেলিভারির তথ্য দিন</h3>
+        <div class="fld"><label for="name">আপনার নাম</label><input id="name" name="name" autocomplete="name" maxlength="80"><p class="err" id="name-err"></p></div>
+        <div class="fld"><label for="phone">মোবাইল নম্বর</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" maxlength="20"><p class="err" id="phone-err"></p></div>
+        <div class="fld"><label for="address">পূর্ণ ঠিকানা</label><textarea id="address" name="address" rows="3" autocomplete="street-address" maxlength="400" placeholder="বাসা/হোল্ডিং, রোড, এলাকা, থানা, জেলা"></textarea><p class="err" id="address-err"></p></div>
+        <fieldset class="fld area">
+          <legend>ডেলিভারি এলাকা</legend>
+          <label class="opt"><input type="radio" name="area" id="area-in" value="inside" checked><span><b data-inl>ঢাকার ভিতরে</b><small>চার্জ <span data-din>৳৭০</span> · <span data-dind>১–২ দিন</span></small></span></label>
+          <label class="opt"><input type="radio" name="area" id="area-out" value="outside"><span><b data-outl>ঢাকার বাইরে</b><small>চার্জ <span data-dout>৳১৩০</span> · <span data-doutd>২–৪ দিন</span></small></span></label>
+        </fieldset>
+        <div class="fld"><label for="qty">পরিমাণ</label>
+          <div class="qty"><button type="button" id="minus" aria-label="একটি কমান">−</button><input id="qty" name="qty" value="1" inputmode="numeric" maxlength="2"><button type="button" id="plus" aria-label="একটি বাড়ান">+</button></div>
+        </div>
+        <div class="fld"><label for="note">নোট (ঐচ্ছিক)</label><input id="note" name="note" maxlength="200" placeholder="যেমন: বিকেলে ডেলিভারি দিলে ভালো হয়"></div>
+        <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="sum" aria-live="polite">
+          <p><span id="s-sub-l">পণ্যের দাম (১টি)</span><span id="s-sub">৳১,২৯০</span></p>
+          <p><span>ডেলিভারি চার্জ</span><span id="s-del">৳৭০</span></p>
+          <p class="tot"><span>সর্বমোট</span><span id="s-total">৳১,৩৬০</span></p>
+        </div>
+        <button class="btn acc wide" id="submit" type="submit">অর্ডার কনফার্ম করুন</button>
+        <p class="msg" id="form-msg" role="status"></p>
+        <p class="fine">ক্যাশ অন ডেলিভারি — পণ্য হাতে পেয়ে টাকা দেবেন।</p>
+      </form>
+
+      <div class="card done" id="done" hidden tabindex="-1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+        <h3 id="d-title">ধন্যবাদ!</h3>
+        <dl><dt>অর্ডার নম্বর</dt><dd id="d-id"></dd><dt>সর্বমোট</dt><dd id="d-total"></dd></dl>
+        <p id="d-text"></p>
+        <a class="btn acc" id="d-wa" hidden href="#order">WhatsApp-এ পাঠান</a><br>
+        <button type="button" class="again" id="again">আরেকটি অর্ডার করুন</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>প্রশ্নোত্তর</h2>
+    <div class="faqs">
+      <details><summary>কোন সাবান দিয়ে চলবে?</summary><p>যেকোনো লিকুইড হ্যান্ডওয়াশ, শাওয়ার জেল বা ডিশওয়াশ লিকুইড। ১ ভাগ সাবানের সঙ্গে ৩ ভাগ পানি মিশিয়ে ভরুন — ঘন সাবান সরাসরি দিলে ফোম কম হয় এবং নজল আটকে যেতে পারে।</p></details>
+      <details><summary>একবার চার্জে কত দিন চলে?</summary><p>ব্যবহারের ওপর নির্ভর করে; সাধারণ পরিবারে একবার পুরো চার্জে কয়েক সপ্তাহ চলে। চার্জ কমে এলে সামনের ব্যাটারি লেভেল দেখেই বুঝবেন।</p></details>
+      <details><summary>চার্জ দেব কীভাবে?</summary><p>বক্সের Type-C কেবল দিয়ে যেকোনো মোবাইল চার্জার, পাওয়ার ব্যাংক বা ল্যাপটপ থেকে চার্জ দিতে পারবেন। চার্জের সময় ডিসপেনসারটি শুকনো জায়গায় রাখুন।</p></details>
+      <details><summary>পানিতে ভিজলে কি নষ্ট হবে?</summary><p>এটি IPX4 মানের, অর্থাৎ পানির ছিটা সহ্য করে। তবে পানিতে ডোবাবেন না বা কলের নিচে ধরে ধোবেন না — ভেজা কাপড়ে মুছে নিন।</p></details>
+      <details><summary>ডেলিভারি পেতে কত দিন লাগবে?</summary><p>সাধারণত <span data-inl>ঢাকার ভিতরে</span> <span data-dind>১–২ দিন</span> এবং <span data-outl>ঢাকার বাইরে</span> <span data-doutd>২–৪ দিন</span> সময় লাগে।</p></details>
+      <details><summary>পণ্য দেখে টাকা দেওয়া যাবে?</summary><p>হ্যাঁ, ক্যাশ অন ডেলিভারি। ডেলিভারি ম্যানের সামনে পণ্য দেখে নিয়ে তারপর টাকা দিন।</p></details>
+      <details><summary>বাচ্চারা কি নিজে ব্যবহার করতে পারবে?</summary><p>হ্যাঁ। কিছু চাপতে হয় না, তাই ছোটরাও সহজে ব্যবহার করতে পারে; মাপমতো ফোম বের হয় বলে সাবানের অপচয়ও কম।</p></details>
+      <details><summary>অফিস বা কারখানার জন্য একসঙ্গে বেশি নিতে চাই</summary><p>একসঙ্গে অনেকগুলো নিতে চাইলে ফোন বা WhatsApp-এ যোগাযোগ করুন; ফর্মে সর্বোচ্চ <span data-max>১০</span>টি পর্যন্ত অর্ডার করা যায়।</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap fbar">
+    <b data-shop>টাচলেস ডিসপেনসার</b>
+    <span>© <span data-year>২০২৬</span> <span data-shop>টাচলেস ডিসপেনসার</span> · ক্যাশ অন ডেলিভারি · সারা দেশে হোম ডেলিভারি</span>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <div><b data-price>৳১,২৯০</b><s data-old>৳১,৮৯০</s></div>
+  <a class="btn acc" href="#order">অর্ডার করুন</a>
+</div>
+
+<script>
+{
+  const D = {shop:"টাচলেস ডিসপেনসার", price:1290, oldPrice:1890, maxQty:10, phone:"", whatsapp:"", sheetUrl:"", fbPixel:""};
+  const U = window.SITE_CONFIG || {};
+  const C = Object.assign({}, D, U);
+  C.delivery = Object.assign({insideLabel:"ঢাকার ভিতরে", inside:70, insideDays:"১–২ দিন", outsideLabel:"ঢাকার বাইরে", outside:130, outsideDays:"২–৪ দিন"}, U.delivery || {});
+
+  const BD = "০১২৩৪৫৬৭৮৯";
+  const num = v => Number(v) || 0;
+  const bn = n => Number(n).toLocaleString("en-IN").replace(/\d/g, d => BD[d]);
+  const tk = n => "৳" + bn(n);
+  const en = s => String(s).replace(/[০-৯]/g, d => BD.indexOf(d));
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const set = (sel, txt) => $$(sel).forEach(e => { e.textContent = txt; });
+
+  // দাম, ডেলিভারি ও দোকানের নাম বসানো
+  const price = num(C.price), oldP = num(C.oldPrice), maxQ = Math.max(1, num(C.maxQty) || 10);
+  const hasOld = oldP > price;
+  const off = hasOld ? Math.round((1 - price / oldP) * 100) : 0;
+  set("[data-shop]", C.shop);
+  set("[data-price]", tk(price));
+  $$("[data-old]").forEach(e => { e.textContent = tk(oldP); e.hidden = !hasOld; });
+  $$("[data-off]").forEach(e => { e.textContent = bn(off) + "% ছাড়"; e.hidden = !off; });
+  set("[data-inl]", C.delivery.insideLabel);
+  set("[data-outl]", C.delivery.outsideLabel);
+  set("[data-din]", tk(C.delivery.inside));
+  set("[data-dout]", tk(C.delivery.outside));
+  set("[data-dind]", C.delivery.insideDays);
+  set("[data-doutd]", C.delivery.outsideDays);
+  set("[data-max]", bn(maxQ));
+  set("[data-year]", bn(new Date().getFullYear()));
+
+  // যোগাযোগ
+  const wa = String(C.whatsapp || "").replace(/\D/g, "");
+  const ph = String(C.phone || "").replace(/[^\d+]/g, "");
+  $$("[data-call]").forEach(a => { if (!ph) return; a.href = "tel:" + ph; a.hidden = false; const t = $("[data-num]", a); if (t) t.textContent = C.phone; });
+  $$("[data-wa]").forEach(a => { if (!wa) return; a.href = "https://wa.me/" + wa; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; });
+  $$("[data-contact]").forEach(e => { e.hidden = !(ph || wa); });
+  $("#demo").hidden = !!(C.sheetUrl || wa);
+
+  // Facebook Pixel (config-এ ID থাকলে)
+  const track = (ev, data) => { try { if (window.fbq) window.fbq("track", ev, data); } catch (e) {} };
+  if (C.fbPixel) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    window.fbq("init", String(C.fbPixel));
+    window.fbq("track", "PageView");
+    track("ViewContent", {content_name:"Automatic Touchless Soap Dispenser", value:price, currency:"BDT"});
+  }
+
+  // অর্ডার ফর্ম
+  const f = $("#order-form");
+  const qty = $("#qty");
+  const btn = $("#submit");
+  const msg = $("#form-msg");
+  const getQ = () => Math.min(maxQ, Math.max(1, parseInt(en(qty.value), 10) || 1));
+  const areaOf = () => (f.elements.area.value === "outside" ? "outside" : "inside");
+  const sum = () => {
+    const q = getQ(), area = areaOf();
+    const del = num(C.delivery[area]);
+    return {q, area, del, sub: q * price, total: q * price + del};
+  };
+  const draw = () => {
+    const s = sum();
+    $("#s-sub-l").textContent = "পণ্যের দাম (" + bn(s.q) + "টি)";
+    $("#s-sub").textContent = tk(s.sub);
+    $("#s-del").textContent = tk(s.del);
+    $("#s-total").textContent = tk(s.total);
+    if (!btn.disabled) btn.textContent = "অর্ডার কনফার্ম করুন — " + tk(s.total);
+  };
+  $("#minus").addEventListener("click", () => { qty.value = Math.max(1, getQ() - 1); draw(); });
+  $("#plus").addEventListener("click", () => { qty.value = Math.min(maxQ, getQ() + 1); draw(); });
+  qty.addEventListener("blur", () => { qty.value = getQ(); draw(); });
+  f.addEventListener("input", draw);
+  f.addEventListener("change", draw);
+
+  let started = false;
+  f.addEventListener("focusin", () => { if (!started) { started = true; track("InitiateCheckout", {value: sum().total, currency: "BDT"}); } });
+
+  const normPhone = v => en(v).replace(/[\s\-()]/g, "").replace(/^\+?88/, "");
+  const rules = {
+    name: v => v.trim().length >= 2 || "আপনার নাম লিখুন",
+    phone: v => /^01[3-9]\d{8}$/.test(normPhone(v)) || "১১ সংখ্যার সঠিক মোবাইল নম্বর লিখুন, যেমন 01XXXXXXXXX",
+    address: v => v.trim().length >= 8 || "বাসা, রোড, এলাকা ও জেলাসহ পূর্ণ ঠিকানা লিখুন"
+  };
+  const check = () => {
+    let first = null;
+    for (const k of Object.keys(rules)) {
+      const el = f.elements[k], r = rules[k](el.value), err = $("#" + k + "-err");
+      if (r === true) { err.textContent = ""; el.removeAttribute("aria-invalid"); }
+      else { err.textContent = r; el.setAttribute("aria-invalid", "true"); first = first || el; }
+    }
+    return first;
+  };
+  Object.keys(rules).forEach(k => f.elements[k].addEventListener("input", () => {
+    const el = f.elements[k]; if (!el.value || !el.hasAttribute("aria-invalid")) return;
+    const r = rules[k](el.value); if (r === true) { $("#" + k + "-err").textContent = ""; el.removeAttribute("aria-invalid"); }
+  }));
+
+  const pad = n => String(n).padStart(2, "0");
+  const orderId = () => { const d = new Date(); return "SD" + String(d.getFullYear()).slice(2) + pad(d.getMonth() + 1) + pad(d.getDate()) + "-" + (1000 + Math.floor(Math.random() * 9000)); };
+
+  const send = async o => {
+    if (!C.sheetUrl) return false;
+    const ctl = typeof AbortController === "function" ? new AbortController() : null;
+    const timer = ctl ? setTimeout(() => ctl.abort(), 15000) : 0;
+    try {
+      await fetch(C.sheetUrl, {method: "POST", mode: "no-cors", body: new URLSearchParams(o), signal: ctl ? ctl.signal : undefined});
+      return true;
+    } catch (e) { return false; }
+    finally { clearTimeout(timer); }
+  };
+
+  const waText = o => [
+    "নতুন অর্ডার — " + o.id,
+    "পণ্য: Automatic Touchless Soap Dispenser × " + o.qty,
+    "নাম: " + o.name,
+    "মোবাইল: " + o.phone,
+    "ঠিকানা: " + o.address,
+    "এলাকা: " + o.areaLabel,
+    "সর্বমোট: " + tk(o.total) + " (ডেলিভারি চার্জসহ)",
+    o.note ? "নোট: " + o.note : ""
+  ].filter(Boolean).join("\n");
+
+  const done = (o, saved) => {
+    $("#d-title").textContent = "ধন্যবাদ, " + o.name + "!";
+    $("#d-id").textContent = o.id;
+    $("#d-total").textContent = tk(o.total);
+    $("#d-text").textContent = saved
+      ? "অর্ডারটি আমরা পেয়েছি। শিগগিরই " + o.phone + " নম্বরে ফোন করে কনফার্ম করা হবে। টাকা দেবেন পণ্য হাতে পেয়ে।"
+      : "শেষ ধাপ: নিচের বাটনে চাপ দিয়ে WhatsApp-এ অর্ডারের মেসেজটি পাঠিয়ে দিন, তাহলেই অর্ডার নিশ্চিত হবে।";
+    const a = $("#d-wa");
+    if (wa) {
+      a.href = "https://wa.me/" + wa + "?text=" + encodeURIComponent(waText(o));
+      a.target = "_blank"; a.rel = "noopener";
+      a.textContent = saved ? "WhatsApp-এ অর্ডারের কপি পাঠান" : "WhatsApp-এ অর্ডার পাঠান";
+      a.hidden = false;
+    } else a.hidden = true;
+    f.hidden = true;
+    const box = $("#done"); box.hidden = false; box.focus();
+    track("Purchase", {value: o.total, currency: "BDT", num_items: o.qty});
+  };
+
+  let sending = false;
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (sending || f.elements.website.value) return;
+    msg.textContent = "";
+    const bad = check();
+    if (bad) { bad.focus(); return; }
+    const s = sum();
+    const o = {
+      id: orderId(),
+      name: f.elements.name.value.trim(),
+      phone: normPhone(f.elements.phone.value),
+      address: f.elements.address.value.trim(),
+      area: s.area,
+      areaLabel: s.area === "outside" ? C.delivery.outsideLabel : C.delivery.insideLabel,
+      qty: s.q, price: price, delivery: s.del, total: s.total,
+      note: f.elements.note.value.trim(),
+      page: location.href
+    };
+    sending = true; btn.disabled = true; btn.textContent = "পাঠানো হচ্ছে…";
+    const saved = await send(o);
+    sending = false; btn.disabled = false; draw();
+    if (!saved && !wa) {
+      msg.textContent = C.sheetUrl
+        ? "দুঃখিত, অর্ডার পাঠানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন" + (ph ? " অথবা " + C.phone + " নম্বরে ফোন করুন।" : "।")
+        : "অনলাইন অর্ডার এখনো চালু হয়নি (ডেমো মোড)। config.js-এ sheetUrl বা whatsapp বসান।";
+      return;
+    }
+    done(o, saved);
+  });
+
+  $("#again").addEventListener("click", () => {
+    f.reset(); f.hidden = false; $("#done").hidden = true; draw(); f.elements.name.focus();
+  });
+
+  draw();
+
+  // মোবাইলের নিচের অর্ডার বার — অর্ডার সেকশনে পৌঁছালে লুকাবে
+  const bar = $("#mbar");
+  if ("IntersectionObserver" in window) {
+    const barObs = new IntersectionObserver(es => es.forEach(x => bar.classList.toggle("off", x.isIntersecting)), {threshold: 0.1});
+    barObs.observe($("#order"));
+  }
+}
+</script>
+</body>
+</html>
